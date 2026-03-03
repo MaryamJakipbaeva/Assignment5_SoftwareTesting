@@ -9,7 +9,11 @@
     "build": "tsc",
     "test": "vitest",
     "test:ui": "vitest --ui",
-    "test:run": "vitest run"
+    "test:run": "vitest run",
+     "test:api": "vitest run tests/api",
+  "test:api:watch": "vitest tests/api",
+  "test:e2e": "playwright test tests/e2e",
+  "test:e2e:ui": "playwright test --ui"
   },
   "keywords": [],
   "author": "",
